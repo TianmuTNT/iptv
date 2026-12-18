@@ -1,4 +1,4 @@
-## ✨于 2026-12-18 05:52:18 更新
+## ✨于 2026-12-18 09:16:40 更新
 **🎉自用IPTV源**
 
 https://ghfast.top/raw.githubusercontent.com/TianmuTNT/iptv/main/iptv.txt
