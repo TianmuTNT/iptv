@@ -242,6 +242,8 @@ https://live.metshop.top/huya/29465849
 #EXTINF:-1 tvg-name="射雕英雄传",射雕英雄传
 https://live.metshop.top/huya/23824164
 #EXTINF:-1 tvg-name="山西卫视",山西卫视
+http://liveflash.sxrtv.com/live/sxwshd.m3u8?sub_m3u8=true&edge_slice=true
+#EXTINF:-1 tvg-name="山西卫视",山西卫视
 http://119.39.9.8:9901/tsfile/live/0118_1.m3u8
 #EXTINF:-1 tvg-name="嵊州新闻综合",嵊州新闻综合
 http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
